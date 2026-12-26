@@ -22,8 +22,8 @@ atlas of the human brain's cytoarchitecture. \emph{Science}, 369(6506):988-992.
 \doi{10.1126/science.abb4588}
 }
 \seealso{
-Other ggseg_atlases: 
-\code{\link{julich_subcortical}()}
+Other ggseg_atlases:
+\code{\link[=julich_subcortical]{julich_subcortical()}}
 }
 \concept{cortical_atlases}
 \concept{ggseg_atlases}
