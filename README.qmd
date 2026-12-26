@@ -54,6 +54,7 @@ pak::pak("ggsegverse/ggsegJulich")
 ```{r}
 #| label: cortical
 library(ggseg)
+library(ggseg.formats)
 library(ggsegJulich)
 plot(julich_cortical())
 ```
