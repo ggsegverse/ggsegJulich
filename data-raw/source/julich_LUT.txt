@@ -1,297 +1,297 @@
-  1  Frontal-to-Temporal-I_(GapMap)_left  179  68  97   0  cortical
-  2  Frontal-to-Temporal-I_(GapMap)_right  179  68  97   0  cortical
-  3  Ch_123_(Basal_Forebrain)_left   179  68  97   0  subcortical
-  4  Ch_123_(Basal_Forebrain)_right  179  68  97   0  subcortical
-  5  Ch_4_(Basal_Forebrain)_left     230 130 120   0  subcortical
-  6  Ch_4_(Basal_Forebrain)_right    230 130 120   0  subcortical
-  7  LB_(Amygdala)_left              255 184 140   0  subcortical
-  8  LB_(Amygdala)_right             255 184 140   0  subcortical
-  9  CM_(Amygdala)_left              151  95   0   0  subcortical
- 10  CM_(Amygdala)_right             151  95   0   0  subcortical
- 11  SF_(Amygdala)_left              190 154   1   0  subcortical
- 12  SF_(Amygdala)_right             190 154   1   0  subcortical
- 13  VTM_(Amygdala)_left             216 208  84   0  subcortical
- 14  VTM_(Amygdala)_right            216 208  84   0  subcortical
- 15  IF_(Amygdala)_left               93 116   0   0  subcortical
- 16  IF_(Amygdala)_right              93 116   0   0  subcortical
- 17  MF_(Amygdala)_left              112 174  49   0  subcortical
- 18  MF_(Amygdala)_right             112 174  49   0  subcortical
- 19  BST_(Bed_Nucleus)_left          121 226 134   0  subcortical
- 20  BST_(Bed_Nucleus)_right         121 226 134   0  subcortical
- 21  Area_5L_(SPL)_left              235 124 144   0  cortical
- 22  Area_5L_(SPL)_right             235 124 144   0  cortical
- 23  Area_7M_(SPL)_left              255 172 185   0  cortical
- 24  Area_7M_(SPL)_right             255 172 185   0  cortical
- 25  Area_7PC_(SPL)_left             176  72  81   0  cortical
- 26  Area_7PC_(SPL)_right            176  72  81   0  cortical
- 27  Area_5M_(SPL)_left              232 127 129   0  cortical
- 28  Area_5M_(SPL)_right             232 127 129   0  cortical
- 29  Area_7P_(SPL)_left              255 175 171   0  cortical
- 30  Area_7P_(SPL)_right             255 175 171   0  cortical
- 31  Area_5Ci_(SPL)_left             172  77  64   0  cortical
- 32  Area_5Ci_(SPL)_right            172  77  64   0  cortical
- 33  Area_7A_(SPL)_left              228 131 114   0  cortical
- 34  Area_7A_(SPL)_right             228 131 114   0  cortical
- 35  Area_OP3_(POperc)_left          255 179 156   0  cortical
- 36  Area_OP3_(POperc)_right         255 179 156   0  cortical
- 37  Area_OP4_(POperc)_left          168  82  43   0  cortical
- 38  Area_OP4_(POperc)_right         168  82  43   0  cortical
- 39  Area_OP2_(POperc)_left          223 136  98   0  cortical
- 40  Area_OP2_(POperc)_right         223 136  98   0  cortical
- 41  Area_OP1_(POperc)_left          255 183 142   0  cortical
- 42  Area_OP1_(POperc)_right         255 183 142   0  cortical
- 43  Area_3b_(PostCG)_left           162  87   1   0  cortical
- 44  Area_3b_(PostCG)_right          162  87   1   0  cortical
- 45  Area_1_(PostCG)_left            217 140  81   0  cortical
- 46  Area_1_(PostCG)_right           217 140  81   0  cortical
- 47  Area_2_(PostCS)_left            255 187 128   0  cortical
- 48  Area_2_(PostCS)_right           255 187 128   0  cortical
- 49  Area_3a_(PostCG)_left           156  92   0   0  cortical
- 50  Area_3a_(PostCG)_right          156  92   0   0  cortical
- 51  Area_PF_(IPL)_left              210 144  63   0  cortical
- 52  Area_PF_(IPL)_right             210 144  63   0  cortical
- 53  Area_PFcm_(IPL)_left            255 192 115   0  cortical
- 54  Area_PFcm_(IPL)_right           255 192 115   0  cortical
- 55  Area_PGa_(IPL)_left             149  96   0   0  cortical
- 56  Area_PGa_(IPL)_right            149  96   0   0  cortical
- 57  Area_PFt_(IPL)_left             202 149  43   0  cortical
- 58  Area_PFt_(IPL)_right            202 149  43   0  cortical
- 59  Area_PFm_(IPL)_left             248 196 103   0  cortical
- 60  Area_PFm_(IPL)_right            248 196 103   0  cortical
- 61  Area_PGp_(IPL)_left             141 100   0   0  cortical
- 62  Area_PGp_(IPL)_right            141 100   0   0  cortical
- 63  Area_PFop_(IPL)_left            193 153  15   0  cortical
- 64  Area_PFop_(IPL)_right           193 153  15   0  cortical
- 65  Area_hPO1_(POS)_left            238 200  93   0  cortical
- 66  Area_hPO1_(POS)_right           238 200  93   0  cortical
- 67  Area_hIP1_(IPS)_left            133 104   0   0  cortical
- 68  Area_hIP1_(IPS)_right           133 104   0   0  cortical
- 69  Area_hIP7_(IPS)_left            183 157   0   0  cortical
- 70  Area_hIP7_(IPS)_right           183 157   0   0  cortical
- 71  Area_hIP3_(IPS)_left            226 204  87   0  cortical
- 72  Area_hIP3_(IPS)_right           226 204  87   0  cortical
- 73  Area_hIP2_(IPS)_left            123 108   0   0  cortical
- 74  Area_hIP2_(IPS)_right           123 108   0   0  cortical
- 75  Area_hIP4_(IPS)_left            172 161   0   0  cortical
- 76  Area_hIP4_(IPS)_right           172 161   0   0  cortical
- 77  Area_hIP5_(IPS)_left            214 208  84   0  cortical
- 78  Area_hIP5_(IPS)_right           214 208  84   0  cortical
- 79  Area_hIP6_(IPS)_left            112 112   0   0  cortical
- 80  Area_hIP6_(IPS)_right           112 112   0   0  cortical
- 81  Area_hIP8_(IPS)_left            159 164   0   0  cortical
- 82  Area_hIP8_(IPS)_right           159 164   0   0  cortical
- 83  Area_hOc6_(POS)_left            201 212  86   0  cortical
- 84  Area_hOc6_(POS)_right           201 212  86   0  cortical
- 85  Area_hOc4d_(Cuneus)_left        100 115   0   0  cortical
- 86  Area_hOc4d_(Cuneus)_right       100 115   0   0  cortical
- 87  Area_hOc3d_(Cuneus)_left        146 168   0   0  cortical
- 88  Area_hOc3d_(Cuneus)_right       146 168   0   0  cortical
- 89  Area_hOc3v_(LingG)_left         187 216  92   0  cortical
- 90  Area_hOc3v_(LingG)_right        187 216  92   0  cortical
- 91  Area_hOc4v_(LingG)_left          85 118   0   0  cortical
- 92  Area_hOc4v_(LingG)_right         85 118   0   0  cortical
- 93  Area_hOc2_(V2,_18)_left         130 171  24   0  cortical
- 94  Area_hOc2_(V2,_18)_right        130 171  24   0  cortical
- 95  Area_hOc1_(V1,_17,_CalcS)_left  171 219 102   0  cortical
- 96  Area_hOc1_(V1,_17,_CalcS)_right  171 219 102   0  cortical
- 97  Area_hOc4lp_(LOC)_left           66 121   0   0  cortical
- 98  Area_hOc4lp_(LOC)_right          66 121   0   0  cortical
- 99  Area_hOc5_(LOC)_left            113 174  48   0  cortical
-100  Area_hOc5_(LOC)_right           113 174  48   0  cortical
-101  Area_hOc4la_(LOC)_left          153 222 113   0  cortical
-102  Area_hOc4la_(LOC)_right         153 222 113   0  cortical
-103  Area_IFJ1_(IFS,PreCS)_left       40 123   0   0  cortical
-104  Area_IFJ1_(IFS,PreCS)_right      40 123   0   0  cortical
-105  Area_IFS4_(IFS)_left             92 177  68   0  cortical
-106  Area_IFS4_(IFS)_right            92 177  68   0  cortical
-107  Area_IFS2_(IFS)_left            134 225 126   0  cortical
-108  Area_IFS2_(IFS)_right           134 225 126   0  cortical
-109  Area_IFS1_(IFS)_left              0 126   0   0  cortical
-110  Area_IFS1_(IFS)_right             0 126   0   0  cortical
-111  Area_IFS3_(IFS)_left             64 179  85   0  cortical
-112  Area_IFS3_(IFS)_right            64 179  85   0  cortical
-113  Area_IFJ2_(IFS,PreCS)_left      112 227 140   0  cortical
-114  Area_IFJ2_(IFS,PreCS)_right     112 227 140   0  cortical
-115  Area_8v2_(MFG)_left               0 128  31   0  cortical
-116  Area_8v2_(MFG)_right              0 128  31   0  cortical
-117  Area_8v1_(MFG)_left               4 181 101   0  cortical
-118  Area_8v1_(MFG)_right              4 181 101   0  cortical
-119  Area_44_(IFG)_left               86 229 154   0  cortical
-120  Area_44_(IFG)_right              86 229 154   0  cortical
-121  Area_45_(IFG)_left                0 130  55   0  cortical
-122  Area_45_(IFG)_right               0 130  55   0  cortical
-123  Area_6d2_(PreCG)_left             0 183 116   0  cortical
-124  Area_6d2_(PreCG)_right            0 183 116   0  cortical
-125  Area_6d1_(PreCG)_left            50 230 168   0  cortical
-126  Area_6d1_(PreCG)_right           50 230 168   0  cortical
-127  Area_6ma_(preSMA,_mesial_SFG)_left    0 131  73   0  cortical
-128  Area_6ma_(preSMA,_mesial_SFG)_right    0 131  73   0  cortical
-129  Area_6d3_(SFS)_left               0 184 131   0  cortical
-130  Area_6d3_(SFS)_right              0 184 131   0  cortical
-131  Area_Fp1_(FPole)_left             0 231 182   0  cortical
-132  Area_Fp1_(FPole)_right            0 231 182   0  cortical
-133  Area_Fp2_(FPole)_left             0 132  88   0  cortical
-134  Area_Fp2_(FPole)_right            0 132  88   0  cortical
-135  Area_6mp_(SMA,_mesial_SFG)_left    0 185 145   0  cortical
-136  Area_6mp_(SMA,_mesial_SFG)_right    0 185 145   0  cortical
-137  Area_4p_(PreCG)_left              0 232 195   0  cortical
-138  Area_4p_(PreCG)_right             0 232 195   0  cortical
-139  Area_4a_(PreCG)_left              0 133 102   0  cortical
-140  Area_4a_(PreCG)_right             0 133 102   0  cortical
-141  Area_Fo1_(OFC)_left               0 185 158   0  cortical
-142  Area_Fo1_(OFC)_right              0 185 158   0  cortical
-143  Area_Fo3_(OFC)_left               0 232 208   0  cortical
-144  Area_Fo3_(OFC)_right              0 232 208   0  cortical
-145  Area_Fo2_(OFC)_left               0 133 115   0  cortical
-146  Area_Fo2_(OFC)_right              0 133 115   0  cortical
-147  Area_Op7_(Frontal_Operculum)_left    0 184 171   0  cortical
-148  Area_Op7_(Frontal_Operculum)_right    0 184 171   0  cortical
-149  Area_Op8_(Frontal_Operculum)_left    0 231 221   0  cortical
-150  Area_Op8_(Frontal_Operculum)_right    0 231 221   0  cortical
-151  Area_Op5_(Frontal_Operculum)_left    0 132 127   0  cortical
-152  Area_Op5_(Frontal_Operculum)_right    0 132 127   0  cortical
-153  Area_Op6_(Frontal_Operculum)_left    0 184 182   0  cortical
-154  Area_Op6_(Frontal_Operculum)_right    0 184 182   0  cortical
-155  Area_Op9_(Frontal_Operculum)_left    0 230 233   0  cortical
-156  Area_Op9_(Frontal_Operculum)_right    0 230 233   0  cortical
-157  Area_Fo6_(OFC)_left               0 131 138   0  cortical
-158  Area_Fo6_(OFC)_right              0 131 138   0  cortical
-159  Area_Fo5_(OFC)_left               0 182 194   0  cortical
-160  Area_Fo5_(OFC)_right              0 182 194   0  cortical
-161  Area_Fo7_(OFC)_left               0 228 244   0  cortical
-162  Area_Fo7_(OFC)_right              0 228 244   0  cortical
-163  Area_Fo4_(OFC)_left               0 130 149   0  cortical
-164  Area_Fo4_(OFC)_right              0 130 149   0  cortical
-165  Area_8d2_(SFG)_left               0 180 204   0  cortical
-166  Area_8d2_(SFG)_right              0 180 204   0  cortical
-167  Area_8d1_(SFG)_left               0 225 254   0  cortical
-168  Area_8d1_(SFG)_right              0 225 254   0  cortical
-169  Area_Ig3_(Insula)_left            0 127 158   0  cortical
-170  Area_Ig3_(Insula)_right           0 127 158   0  cortical
-171  Area_Ig1_(Insula)_left            0 177 213   0  cortical
-172  Area_Ig1_(Insula)_right           0 177 213   0  cortical
-173  Area_Ig2_(Insula)_left           35 222 255   0  cortical
-174  Area_Ig2_(Insula)_right          35 222 255   0  cortical
-175  Area_Ia2_(Insula)_left            0 124 167   0  cortical
-176  Area_Ia2_(Insula)_right           0 124 167   0  cortical
-177  Area_Ia1_(Insula)_left            0 173 221   0  cortical
-178  Area_Ia1_(Insula)_right           0 173 221   0  cortical
-179  Area_Ia3_(Insula)_left           84 218 255   0  cortical
-180  Area_Ia3_(Insula)_right          84 218 255   0  cortical
-181  Area_Id2_(Insula)_left            0 120 174   0  cortical
-182  Area_Id2_(Insula)_right           0 120 174   0  cortical
-183  Area_Id8_(Insula)_left            7 169 228   0  cortical
-184  Area_Id8_(Insula)_right           7 169 228   0  cortical
-185  Area_Id1_(Insula)_left          116 214 255   0  cortical
-186  Area_Id1_(Insula)_right         116 214 255   0  cortical
-187  Area_Id9_(Insula)_left            0 115 180   0  cortical
-188  Area_Id9_(Insula)_right           0 115 180   0  cortical
-189  Area_Id7_(Insula)_left           76 164 233   0  cortical
-190  Area_Id7_(Insula)_right          76 164 233   0  cortical
-191  Area_Id5_(Insula)_left          143 209 255   0  cortical
-192  Area_Id5_(Insula)_right         143 209 255   0  cortical
-193  Area_Id6_(Insula)_left            0 110 184   0  cortical
-194  Area_Id6_(Insula)_right           0 110 184   0  cortical
-195  Area_Id10_(Insula)_left         109 159 236   0  cortical
-196  Area_Id10_(Insula)_right        109 159 236   0  cortical
-197  Area_Id4_(Insula)_left          167 203 255   0  cortical
-198  Area_Id4_(Insula)_right         167 203 255   0  cortical
-199  Area_Id3_(Insula)_left           66 103 187   0  cortical
-200  Area_Id3_(Insula)_right          66 103 187   0  cortical
-201  Area_STS2_(STS)_left            134 153 238   0  cortical
-202  Area_STS2_(STS)_right           134 153 238   0  cortical
-203  Area_STS1_(STS)_left            189 198 255   0  cortical
-204  Area_STS1_(STS)_right           189 198 255   0  cortical
-205  Area_TE_3_(STG)_left             96  96 188   0  cortical
-206  Area_TE_3_(STG)_right            96  96 188   0  cortical
-207  Area_TE_2.2_(STG)_left          155 147 238   0  cortical
-208  Area_TE_2.2_(STG)_right         155 147 238   0  cortical
-209  Area_TE_2.1_(STG)_left          208 192 255   0  cortical
-210  Area_TE_2.1_(STG)_right         208 192 255   0  cortical
-211  Area_TI_(STG)_left              117  89 187   0  cortical
-212  Area_TI_(STG)_right             117  89 187   0  cortical
-213  Area_TeI_(STG)_left             173 141 237   0  cortical
-214  Area_TeI_(STG)_right            173 141 237   0  cortical
-215  Area_TE_1.2_(HESCHL)_left       224 186 255   0  cortical
-216  Area_TE_1.2_(HESCHL)_right      224 186 255   0  cortical
-217  Area_TE_1.1_(HESCHL)_left       135  81 184   0  cortical
-218  Area_TE_1.1_(HESCHL)_right      135  81 184   0  cortical
-219  Area_TE_1.0_(HESCHL)_left       189 135 234   0  cortical
-220  Area_TE_1.0_(HESCHL)_right      189 135 234   0  cortical
-221  Area_Ph3_(PhG)_left             239 181 255   0  cortical
-222  Area_Ph3_(PhG)_right            239 181 255   0  cortical
-223  Area_Ph1_(PhG)_left             148  74 180   0  cortical
-224  Area_Ph1_(PhG)_right            148  74 180   0  cortical
-225  Area_Ph2_(PhG)_left             202 130 229   0  cortical
-226  Area_Ph2_(PhG)_right            202 130 229   0  cortical
-227  Area_FG2_(FusG)_left            252 176 255   0  cortical
-228  Area_FG2_(FusG)_right           252 176 255   0  cortical
-229  Area_FG3_(FusG)_left            159  68 174   0  cortical
-230  Area_FG3_(FusG)_right           159  68 174   0  cortical
-231  Area_FG1_(FusG)_left            213 125 222   0  cortical
-232  Area_FG1_(FusG)_right           213 125 222   0  cortical
-233  Area_FG4_(FusG)_left            255 172 255   0  cortical
-234  Area_FG4_(FusG)_right           255 172 255   0  cortical
-235  Area_CoS1_(CoS)_left            168  63 166   0  cortical
-236  Area_CoS1_(CoS)_right           168  63 166   0  cortical
-237  Area_TPJ_(STG/SMG)_left         221 121 214   0  cortical
-238  Area_TPJ_(STG/SMG)_right        221 121 214   0  cortical
-239  Frontal-to-Occipital_(GapMap)_left  255 169 255   0  cortical
-240  Frontal-to-Occipital_(GapMap)_right  255 169 255   0  cortical
-241  Temporal-to-Parietal_(GapMap)_left  174  59 157   0  cortical
-242  Temporal-to-Parietal_(GapMap)_right  174  59 157   0  cortical
-243  Frontal-I_(GapMap)_left         228 119 205   0  cortical
-244  Frontal-I_(GapMap)_right        228 119 205   0  cortical
-245  Frontal-to-Temporal-II_(GapMap)_left  255 167 248   0  cortical
-246  Frontal-to-Temporal-II_(GapMap)_right  255 167 248   0  cortical
-247  Frontal-II_(GapMap)_left        178  58 147   0  cortical
-248  Frontal-II_(GapMap)_right       178  58 147   0  cortical
-249  Area_p24c_(pACC)_left           232 118 194   0  cortical
-250  Area_p24c_(pACC)_right          232 118 194   0  cortical
-251  Area_25_(sACC)_left             255 166 237   0  cortical
-252  Area_25_(sACC)_right            255 166 237   0  cortical
-253  Area_p24ab_(pACC)_left          180  58 136   0  cortical
-254  Area_p24ab_(pACC)_right         180  58 136   0  cortical
-255  Area_s32_(sACC)_left            235 118 183   0  cortical
-256  Area_s32_(sACC)_right           235 118 183   0  cortical
-257  Area_33_(ACC)_left              255 166 225   0  cortical
-258  Area_33_(ACC)_right             255 166 225   0  cortical
-259  Area_p32_(pACC)_left            181  60 124   0  cortical
-260  Area_p32_(pACC)_right           181  60 124   0  cortical
-261  Area_s24_(sACC)_left            237 119 171   0  cortical
-262  Area_s24_(sACC)_right           237 119 171   0  cortical
-263  HC-Presubiculum_(Hippocampus)_left  255 167 213   0  cortical
-264  HC-Presubiculum_(Hippocampus)_right  255 167 213   0  cortical
-265  HATA_(Hippocampus)_left           0 130  59   0  subcortical
-266  HATA_(Hippocampus)_right          0 130  59   0  subcortical
-267  Entorhinal_Cortex_left          181  64 111   0  cortical
-268  Entorhinal_Cortex_right         181  64 111   0  cortical
-269  CA3_(Hippocampus)_left            0 184 141   0  subcortical
-270  CA3_(Hippocampus)_right           0 184 141   0  subcortical
-271  HC-Transsubiculum_(Hippocampus)_left  236 121 157   0  cortical
-272  HC-Transsubiculum_(Hippocampus)_right  236 121 157   0  cortical
-273  HC-Subiculum_(Hippocampus)_left    0 232 213   0  subcortical
-274  HC-Subiculum_(Hippocampus)_right    0 232 213   0  subcortical
-275  HC-Prosubiculum_(Hippocampus)_left    0 131 137   0  subcortical
-276  HC-Prosubiculum_(Hippocampus)_right    0 131 137   0  subcortical
-277  HC-Parasubiculum_(Hippocampus)_left  255 169 199   0  cortical
-278  HC-Parasubiculum_(Hippocampus)_right  255 169 199   0  cortical
-279  DG_(Hippocampus)_left             0 179 208   0  subcortical
-280  DG_(Hippocampus)_right            0 179 208   0  subcortical
-281  CA2_(Hippocampus)_left           86 218 255   0  subcortical
-282  CA2_(Hippocampus)_right          86 218 255   0  subcortical
-283  CA1_(Hippocampus)_left            0 112 183   0  subcortical
-284  CA1_(Hippocampus)_right           0 112 183   0  subcortical
-285  Interposed_Nucleus_(Cerebellum)_left  139 152 238   0  subcortical
-286  Interposed_Nucleus_(Cerebellum)_right  139 152 238   0  subcortical
-287  Dorsal_Dentate_Nucleus_(Cerebellum)_left  221 187 255   0  subcortical
-288  Dorsal_Dentate_Nucleus_(Cerebellum)_right  221 187 255   0  subcortical
-289  Ventral_Dentate_Nucleus_(Cerebellum)_left  153  72 178   0  subcortical
-290  Ventral_Dentate_Nucleus_(Cerebellum)_right  153  72 178   0  subcortical
-291  Fastigial_Nucleus_(Cerebellum)_left  221 122 215   0  subcortical
-292  Fastigial_Nucleus_(Cerebellum)_right  221 122 215   0  subcortical
-293  CGM_(Metathalamus)_left         255 167 243   0  subcortical
-294  CGM_(Metathalamus)_right        255 167 243   0  subcortical
-295  CGL_(Metathalamus)_left         181  60 123   0  subcortical
-296  CGL_(Metathalamus)_right        181  60 123   0  subcortical
+  1  Frontal-to-Temporal-I_(GapMap)_left   64 126 100   0  cortical
+  2  Frontal-to-Temporal-I_(GapMap)_right   64 126 100   0  cortical
+  3  Ch_123_(Basal_Forebrain)_left   159 231 112   0  subcortical
+  4  Ch_123_(Basal_Forebrain)_right  159 231 112   0  subcortical
+  5  Ch_4_(Basal_Forebrain)_left      86 214 239   0  subcortical
+  6  Ch_4_(Basal_Forebrain)_right     86 214 239   0  subcortical
+  7  LB_(Amygdala)_left              243  97 154   0  subcortical
+  8  LB_(Amygdala)_right             243  97 154   0  subcortical
+  9  CM_(Amygdala)_left               39 106   0   0  subcortical
+ 10  CM_(Amygdala)_right              39 106   0   0  subcortical
+ 11  SF_(Amygdala)_left               88 251 244   0  subcortical
+ 12  SF_(Amygdala)_right              88 251 244   0  subcortical
+ 13  VTM_(Amygdala)_left              85 156 177   0  subcortical
+ 14  VTM_(Amygdala)_right             85 156 177   0  subcortical
+ 15  IF_(Amygdala)_left              200 200 200   0  subcortical
+ 16  IF_(Amygdala)_right             200 200 200   0  subcortical
+ 17  MF_(Amygdala)_left                1 170   3   0  subcortical
+ 18  MF_(Amygdala)_right               1 170   3   0  subcortical
+ 19  BST_(Bed_Nucleus)_left           22 238   6   0  subcortical
+ 20  BST_(Bed_Nucleus)_right          22 238   6   0  subcortical
+ 21  Area_5L_(SPL)_left              184 185  58   0  cortical
+ 22  Area_5L_(SPL)_right             184 185  58   0  cortical
+ 23  Area_7M_(SPL)_left              205  61 236   0  cortical
+ 24  Area_7M_(SPL)_right             205  61 236   0  cortical
+ 25  Area_7PC_(SPL)_left             252  89  28   0  cortical
+ 26  Area_7PC_(SPL)_right            252  89  28   0  cortical
+ 27  Area_5M_(SPL)_left              225 245  76   0  cortical
+ 28  Area_5M_(SPL)_right             225 245  76   0  cortical
+ 29  Area_7P_(SPL)_left               52  20 106   0  cortical
+ 30  Area_7P_(SPL)_right              52  20 106   0  cortical
+ 31  Area_5Ci_(SPL)_left              79 242 146   0  cortical
+ 32  Area_5Ci_(SPL)_right             79 242 146   0  cortical
+ 33  Area_7A_(SPL)_left               38 204  19   0  cortical
+ 34  Area_7A_(SPL)_right              38 204  19   0  cortical
+ 35  Area_OP3_(POperc)_left           58 122  80   0  cortical
+ 36  Area_OP3_(POperc)_right          58 122  80   0  cortical
+ 37  Area_OP4_(POperc)_left           89  80 132   0  cortical
+ 38  Area_OP4_(POperc)_right          89  80 132   0  cortical
+ 39  Area_OP2_(POperc)_left           36  47 221   0  cortical
+ 40  Area_OP2_(POperc)_right          36  47 221   0  cortical
+ 41  Area_OP1_(POperc)_left          250 182  34   0  cortical
+ 42  Area_OP1_(POperc)_right         250 182  34   0  cortical
+ 43  Area_3b_(PostCG)_left           239 246 155   0  cortical
+ 44  Area_3b_(PostCG)_right          239 246 155   0  cortical
+ 45  Area_1_(PostCG)_left            232 185 250   0  cortical
+ 46  Area_1_(PostCG)_right           232 185 250   0  cortical
+ 47  Area_2_(PostCS)_left             23  13  35   0  cortical
+ 48  Area_2_(PostCS)_right            23  13  35   0  cortical
+ 49  Area_3a_(PostCG)_left           187 133  50   0  cortical
+ 50  Area_3a_(PostCG)_right          187 133  50   0  cortical
+ 51  Area_PF_(IPL)_left              226 211  61   0  cortical
+ 52  Area_PF_(IPL)_right             226 211  61   0  cortical
+ 53  Area_PFcm_(IPL)_left             98 128 120   0  cortical
+ 54  Area_PFcm_(IPL)_right            98 128 120   0  cortical
+ 55  Area_PGa_(IPL)_left              42 236 131   0  cortical
+ 56  Area_PGa_(IPL)_right             42 236 131   0  cortical
+ 57  Area_PFt_(IPL)_left             120 135 232   0  cortical
+ 58  Area_PFt_(IPL)_right            120 135 232   0  cortical
+ 59  Area_PFm_(IPL)_left              53  76 145   0  cortical
+ 60  Area_PFm_(IPL)_right             53  76 145   0  cortical
+ 61  Area_PGp_(IPL)_left              92 116  83   0  cortical
+ 62  Area_PGp_(IPL)_right             92 116  83   0  cortical
+ 63  Area_PFop_(IPL)_left            146 153 177   0  cortical
+ 64  Area_PFop_(IPL)_right           146 153 177   0  cortical
+ 65  Area_hPO1_(POS)_left            153 232 235   0  cortical
+ 66  Area_hPO1_(POS)_right           153 232 235   0  cortical
+ 67  Area_hIP1_(IPS)_left             66 149  82   0  cortical
+ 68  Area_hIP1_(IPS)_right            66 149  82   0  cortical
+ 69  Area_hIP7_(IPS)_left             71 196 218   0  cortical
+ 70  Area_hIP7_(IPS)_right            71 196 218   0  cortical
+ 71  Area_hIP3_(IPS)_left            113 172 229   0  cortical
+ 72  Area_hIP3_(IPS)_right           113 172 229   0  cortical
+ 73  Area_hIP2_(IPS)_left            127 245 203   0  cortical
+ 74  Area_hIP2_(IPS)_right           127 245 203   0  cortical
+ 75  Area_hIP4_(IPS)_left            254  52 184   0  cortical
+ 76  Area_hIP4_(IPS)_right           254  52 184   0  cortical
+ 77  Area_hIP5_(IPS)_left            217  87 210   0  cortical
+ 78  Area_hIP5_(IPS)_right           217  87 210   0  cortical
+ 79  Area_hIP6_(IPS)_left            237 233  37   0  cortical
+ 80  Area_hIP6_(IPS)_right           237 233  37   0  cortical
+ 81  Area_hIP8_(IPS)_left            223 109   3   0  cortical
+ 82  Area_hIP8_(IPS)_right           223 109   3   0  cortical
+ 83  Area_hOc6_(POS)_left            239  66  26   0  cortical
+ 84  Area_hOc6_(POS)_right           239  66  26   0  cortical
+ 85  Area_hOc4d_(Cuneus)_left        109 218  10   0  cortical
+ 86  Area_hOc4d_(Cuneus)_right       109 218  10   0  cortical
+ 87  Area_hOc3d_(Cuneus)_left        105 191  48   0  cortical
+ 88  Area_hOc3d_(Cuneus)_right       105 191  48   0  cortical
+ 89  Area_hOc3v_(LingG)_left          83 179 155   0  cortical
+ 90  Area_hOc3v_(LingG)_right         83 179 155   0  cortical
+ 91  Area_hOc4v_(LingG)_left         222  77 155   0  cortical
+ 92  Area_hOc4v_(LingG)_right        222  77 155   0  cortical
+ 93  Area_hOc2_(V2,_18)_left          84 110  22   0  cortical
+ 94  Area_hOc2_(V2,_18)_right         84 110  22   0  cortical
+ 95  Area_hOc1_(V1,_17,_CalcS)_left  190 132 147   0  cortical
+ 96  Area_hOc1_(V1,_17,_CalcS)_right  190 132 147   0  cortical
+ 97  Area_hOc4lp_(LOC)_left           96 113 253   0  cortical
+ 98  Area_hOc4lp_(LOC)_right          96 113 253   0  cortical
+ 99  Area_hOc5_(LOC)_left            255   0   0   0  cortical
+100  Area_hOc5_(LOC)_right           255   0   0   0  cortical
+101  Area_hOc4la_(LOC)_left          233 168 189   0  cortical
+102  Area_hOc4la_(LOC)_right         233 168 189   0  cortical
+103  Area_IFJ1_(IFS,PreCS)_left      229   0 160   0  cortical
+104  Area_IFJ1_(IFS,PreCS)_right     229   0 160   0  cortical
+105  Area_IFS4_(IFS)_left             31  73 125   0  cortical
+106  Area_IFS4_(IFS)_right            31  73 125   0  cortical
+107  Area_IFS2_(IFS)_left            255   0   0   0  cortical
+108  Area_IFS2_(IFS)_right           255   0   0   0  cortical
+109  Area_IFS1_(IFS)_left            112  48 160   0  cortical
+110  Area_IFS1_(IFS)_right           112  48 160   0  cortical
+111  Area_IFS3_(IFS)_left              2 128  50   0  cortical
+112  Area_IFS3_(IFS)_right             2 128  50   0  cortical
+113  Area_IFJ2_(IFS,PreCS)_left      223 106  22   0  cortical
+114  Area_IFJ2_(IFS,PreCS)_right     223 106  22   0  cortical
+115  Area_8v2_(MFG)_left              29 109  19   0  cortical
+116  Area_8v2_(MFG)_right             29 109  19   0  cortical
+117  Area_8v1_(MFG)_left             169 187 180   0  cortical
+118  Area_8v1_(MFG)_right            169 187 180   0  cortical
+119  Area_44_(IFG)_left               54  74  75   0  cortical
+120  Area_44_(IFG)_right              54  74  75   0  cortical
+121  Area_45_(IFG)_left              167 103 146   0  cortical
+122  Area_45_(IFG)_right             167 103 146   0  cortical
+123  Area_6d2_(PreCG)_left           170 151 180   0  cortical
+124  Area_6d2_(PreCG)_right          170 151 180   0  cortical
+125  Area_6d1_(PreCG)_left            45  33  27   0  cortical
+126  Area_6d1_(PreCG)_right           45  33  27   0  cortical
+127  Area_6ma_(preSMA,_mesial_SFG)_left  204 108 222   0  cortical
+128  Area_6ma_(preSMA,_mesial_SFG)_right  204 108 222   0  cortical
+129  Area_6d3_(SFS)_left              55 239  21   0  cortical
+130  Area_6d3_(SFS)_right             55 239  21   0  cortical
+131  Area_Fp1_(FPole)_left           226  14 200   0  cortical
+132  Area_Fp1_(FPole)_right          226  14 200   0  cortical
+133  Area_Fp2_(FPole)_left           239 137 211   0  cortical
+134  Area_Fp2_(FPole)_right          239 137 211   0  cortical
+135  Area_6mp_(SMA,_mesial_SFG)_left   75  95  87   0  cortical
+136  Area_6mp_(SMA,_mesial_SFG)_right   75  95  87   0  cortical
+137  Area_4p_(PreCG)_left            116  92 124   0  cortical
+138  Area_4p_(PreCG)_right           116  92 124   0  cortical
+139  Area_4a_(PreCG)_left            118 239 183   0  cortical
+140  Area_4a_(PreCG)_right           118 239 183   0  cortical
+141  Area_Fo1_(OFC)_left               7 255 179   0  cortical
+142  Area_Fo1_(OFC)_right              7 255 179   0  cortical
+143  Area_Fo3_(OFC)_left             182 189 250   0  cortical
+144  Area_Fo3_(OFC)_right            182 189 250   0  cortical
+145  Area_Fo2_(OFC)_left               0 255   0   0  cortical
+146  Area_Fo2_(OFC)_right              0 255   0   0  cortical
+147  Area_Op7_(Frontal_Operculum)_left  134 116 192   0  cortical
+148  Area_Op7_(Frontal_Operculum)_right  134 116 192   0  cortical
+149  Area_Op8_(Frontal_Operculum)_left   29  76 168   0  cortical
+150  Area_Op8_(Frontal_Operculum)_right   29  76 168   0  cortical
+151  Area_Op5_(Frontal_Operculum)_left  222  78 253   0  cortical
+152  Area_Op5_(Frontal_Operculum)_right  222  78 253   0  cortical
+153  Area_Op6_(Frontal_Operculum)_left  138  63 100   0  cortical
+154  Area_Op6_(Frontal_Operculum)_right  138  63 100   0  cortical
+155  Area_Op9_(Frontal_Operculum)_left  175 123  34   0  cortical
+156  Area_Op9_(Frontal_Operculum)_right  175 123  34   0  cortical
+157  Area_Fo6_(OFC)_left             199 156 187   0  cortical
+158  Area_Fo6_(OFC)_right            199 156 187   0  cortical
+159  Area_Fo5_(OFC)_left             219  11  91   0  cortical
+160  Area_Fo5_(OFC)_right            219  11  91   0  cortical
+161  Area_Fo7_(OFC)_left              64 211 186   0  cortical
+162  Area_Fo7_(OFC)_right             64 211 186   0  cortical
+163  Area_Fo4_(OFC)_left             163 204  53   0  cortical
+164  Area_Fo4_(OFC)_right            163 204  53   0  cortical
+165  Area_8d2_(SFG)_left             192 186 225   0  cortical
+166  Area_8d2_(SFG)_right            192 186 225   0  cortical
+167  Area_8d1_(SFG)_left             175 131 102   0  cortical
+168  Area_8d1_(SFG)_right            175 131 102   0  cortical
+169  Area_Ig3_(Insula)_left          105 253 197   0  cortical
+170  Area_Ig3_(Insula)_right         105 253 197   0  cortical
+171  Area_Ig1_(Insula)_left           18 111  40   0  cortical
+172  Area_Ig1_(Insula)_right          18 111  40   0  cortical
+173  Area_Ig2_(Insula)_left          105  61  82   0  cortical
+174  Area_Ig2_(Insula)_right         105  61  82   0  cortical
+175  Area_Ia2_(Insula)_left          116  24   2   0  cortical
+176  Area_Ia2_(Insula)_right         116  24   2   0  cortical
+177  Area_Ia1_(Insula)_left           71 217  62   0  cortical
+178  Area_Ia1_(Insula)_right          71 217  62   0  cortical
+179  Area_Ia3_(Insula)_left           49 247  90   0  cortical
+180  Area_Ia3_(Insula)_right          49 247  90   0  cortical
+181  Area_Id2_(Insula)_left          225 126  73   0  cortical
+182  Area_Id2_(Insula)_right         225 126  73   0  cortical
+183  Area_Id8_(Insula)_left           79 187  42   0  cortical
+184  Area_Id8_(Insula)_right          79 187  42   0  cortical
+185  Area_Id1_(Insula)_left          141 112 216   0  cortical
+186  Area_Id1_(Insula)_right         141 112 216   0  cortical
+187  Area_Id9_(Insula)_left           23  54 170   0  cortical
+188  Area_Id9_(Insula)_right          23  54 170   0  cortical
+189  Area_Id7_(Insula)_left          188 250 216   0  cortical
+190  Area_Id7_(Insula)_right         188 250 216   0  cortical
+191  Area_Id5_(Insula)_left          112   6  50   0  cortical
+192  Area_Id5_(Insula)_right         112   6  50   0  cortical
+193  Area_Id6_(Insula)_left          138 127 119   0  cortical
+194  Area_Id6_(Insula)_right         138 127 119   0  cortical
+195  Area_Id10_(Insula)_left         179 101 192   0  cortical
+196  Area_Id10_(Insula)_right        179 101 192   0  cortical
+197  Area_Id4_(Insula)_left           38 174 113   0  cortical
+198  Area_Id4_(Insula)_right          38 174 113   0  cortical
+199  Area_Id3_(Insula)_left           32  32  58   0  cortical
+200  Area_Id3_(Insula)_right          32  32  58   0  cortical
+201  Area_STS2_(STS)_left             62 117 123   0  cortical
+202  Area_STS2_(STS)_right            62 117 123   0  cortical
+203  Area_STS1_(STS)_left            205 228   4   0  cortical
+204  Area_STS1_(STS)_right           205 228   4   0  cortical
+205  Area_TE_3_(STG)_left            159 104 108   0  cortical
+206  Area_TE_3_(STG)_right           159 104 108   0  cortical
+207  Area_TE_2.2_(STG)_left           58 104 125   0  cortical
+208  Area_TE_2.2_(STG)_right          58 104 125   0  cortical
+209  Area_TE_2.1_(STG)_left           67 254  44   0  cortical
+210  Area_TE_2.1_(STG)_right          67 254  44   0  cortical
+211  Area_TI_(STG)_left               86 101  22   0  cortical
+212  Area_TI_(STG)_right              86 101  22   0  cortical
+213  Area_TeI_(STG)_left              23  78  92   0  cortical
+214  Area_TeI_(STG)_right             23  78  92   0  cortical
+215  Area_TE_1.2_(HESCHL)_left       202 251 192   0  cortical
+216  Area_TE_1.2_(HESCHL)_right      202 251 192   0  cortical
+217  Area_TE_1.1_(HESCHL)_left         8 113  68   0  cortical
+218  Area_TE_1.1_(HESCHL)_right        8 113  68   0  cortical
+219  Area_TE_1.0_(HESCHL)_left       252  84 222   0  cortical
+220  Area_TE_1.0_(HESCHL)_right      252  84 222   0  cortical
+221  Area_Ph3_(PhG)_left             128   0   0   0  cortical
+222  Area_Ph3_(PhG)_right            128   0   0   0  cortical
+223  Area_Ph1_(PhG)_left               0 128   0   0  cortical
+224  Area_Ph1_(PhG)_right              0 128   0   0  cortical
+225  Area_Ph2_(PhG)_left             128 128   0   0  cortical
+226  Area_Ph2_(PhG)_right            128 128   0   0  cortical
+227  Area_FG2_(FusG)_left            167  94 149   0  cortical
+228  Area_FG2_(FusG)_right           167  94 149   0  cortical
+229  Area_FG3_(FusG)_left            120 147  37   0  cortical
+230  Area_FG3_(FusG)_right           120 147  37   0  cortical
+231  Area_FG1_(FusG)_left            131 183  58   0  cortical
+232  Area_FG1_(FusG)_right           131 183  58   0  cortical
+233  Area_FG4_(FusG)_left            170 220 175   0  cortical
+234  Area_FG4_(FusG)_right           170 220 175   0  cortical
+235  Area_CoS1_(CoS)_left              0   0 128   0  cortical
+236  Area_CoS1_(CoS)_right             0   0 128   0  cortical
+237  Area_TPJ_(STG/SMG)_left          95 195  50   0  cortical
+238  Area_TPJ_(STG/SMG)_right         95 195  50   0  cortical
+239  Frontal-to-Occipital_(GapMap)_left  104 161  93   0  cortical
+240  Frontal-to-Occipital_(GapMap)_right  104 161  93   0  cortical
+241  Temporal-to-Parietal_(GapMap)_left   76  90 161   0  cortical
+242  Temporal-to-Parietal_(GapMap)_right   76  90 161   0  cortical
+243  Frontal-I_(GapMap)_left         186 255  25   0  cortical
+244  Frontal-I_(GapMap)_right        186 255  25   0  cortical
+245  Frontal-to-Temporal-II_(GapMap)_left  161  24  74   0  cortical
+246  Frontal-to-Temporal-II_(GapMap)_right  161  24  74   0  cortical
+247  Frontal-II_(GapMap)_left        255 135  15   0  cortical
+248  Frontal-II_(GapMap)_right       255 135  15   0  cortical
+249  Area_p24c_(pACC)_left           241 164 195   0  cortical
+250  Area_p24c_(pACC)_right          241 164 195   0  cortical
+251  Area_25_(sACC)_left             170  68 220   0  cortical
+252  Area_25_(sACC)_right            170  68 220   0  cortical
+253  Area_p24ab_(pACC)_left          153 195 229   0  cortical
+254  Area_p24ab_(pACC)_right         153 195 229   0  cortical
+255  Area_s32_(sACC)_left            193  94 250   0  cortical
+256  Area_s32_(sACC)_right           193  94 250   0  cortical
+257  Area_33_(ACC)_left               51  57 245   0  cortical
+258  Area_33_(ACC)_right              51  57 245   0  cortical
+259  Area_p32_(pACC)_left             87 135  14   0  cortical
+260  Area_p32_(pACC)_right            87 135  14   0  cortical
+261  Area_s24_(sACC)_left            133  34 201   0  cortical
+262  Area_s24_(sACC)_right           133  34 201   0  cortical
+263  HC-Presubiculum_(Hippocampus)_left    0 255   0   0  cortical
+264  HC-Presubiculum_(Hippocampus)_right    0 255   0   0  cortical
+265  HATA_(Hippocampus)_left         137  12  73   0  subcortical
+266  HATA_(Hippocampus)_right        137  12  73   0  subcortical
+267  Entorhinal_Cortex_left           35 159 214   0  cortical
+268  Entorhinal_Cortex_right          35 159 214   0  cortical
+269  CA3_(Hippocampus)_left          233 211 221   0  subcortical
+270  CA3_(Hippocampus)_right         233 211 221   0  subcortical
+271  HC-Transsubiculum_(Hippocampus)_left  109 251 212   0  cortical
+272  HC-Transsubiculum_(Hippocampus)_right  109 251 212   0  cortical
+273  HC-Subiculum_(Hippocampus)_left  255   0 255   0  subcortical
+274  HC-Subiculum_(Hippocampus)_right  255   0 255   0  subcortical
+275  HC-Prosubiculum_(Hippocampus)_left    0   0 255   0  subcortical
+276  HC-Prosubiculum_(Hippocampus)_right    0   0 255   0  subcortical
+277  HC-Parasubiculum_(Hippocampus)_left  255   0   0   0  cortical
+278  HC-Parasubiculum_(Hippocampus)_right  255   0   0   0  cortical
+279  DG_(Hippocampus)_left           149  55 120   0  subcortical
+280  DG_(Hippocampus)_right          149  55 120   0  subcortical
+281  CA2_(Hippocampus)_left          145  67 101   0  subcortical
+282  CA2_(Hippocampus)_right         145  67 101   0  subcortical
+283  CA1_(Hippocampus)_left          125   9 167   0  subcortical
+284  CA1_(Hippocampus)_right         125   9 167   0  subcortical
+285  Interposed_Nucleus_(Cerebellum)_left   89 201  67   0  subcortical
+286  Interposed_Nucleus_(Cerebellum)_right   89 201  67   0  subcortical
+287  Dorsal_Dentate_Nucleus_(Cerebellum)_left   75 141  53   0  subcortical
+288  Dorsal_Dentate_Nucleus_(Cerebellum)_right   75 141  53   0  subcortical
+289  Ventral_Dentate_Nucleus_(Cerebellum)_left  230  38 137   0  subcortical
+290  Ventral_Dentate_Nucleus_(Cerebellum)_right  230  38 137   0  subcortical
+291  Fastigial_Nucleus_(Cerebellum)_left  249 171  47   0  subcortical
+292  Fastigial_Nucleus_(Cerebellum)_right  249 171  47   0  subcortical
+293  CGM_(Metathalamus)_left         238  40  45   0  subcortical
+294  CGM_(Metathalamus)_right        238  40  45   0  subcortical
+295  CGL_(Metathalamus)_left          63  65 107   0  subcortical
+296  CGL_(Metathalamus)_right         63  65 107   0  subcortical
 

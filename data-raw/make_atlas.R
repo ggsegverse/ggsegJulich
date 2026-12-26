@@ -141,30 +141,14 @@ stopifnot(
 )
 
 # ── Palette ───────────────────────────────────────────────────────
-# Each structure gets a hue of its own, spread over the circle and
-# stepped through three luminances so neighbouring hues still separate,
-# and a structure's two sides share it, the way FreeSurfer's own tables
-# do. The two atlases are drawn from the ramp separately, so a colour is
-# unique within an atlas rather than within the table.
-structure_colours <- function(labels) {
-  structures <- unique(structure_of(labels))
-  n <- length(structures)
-  cols <- grDevices::hcl(
-    h = seq(0, 360, length.out = n + 1L)[seq_len(n)],
-    c = 75,
-    l = rep_len(c(45, 65, 82), n)
-  )
-  # hcl() clips out-of-gamut colours silently, which at a larger n would
-  # hand back two structures the same colour.
-  stopifnot(!anyDuplicated(cols))
-  cols[match(structure_of(labels), structures)]
-}
-
-is_cortical <- lut$type == "cortical"
-colours <- character(nrow(lut))
-colours[is_cortical] <- structure_colours(lut$label[is_cortical])
-colours[!is_cortical] <- structure_colours(lut$label[!is_cortical])
-
+# Julich-Brain's own colours, from the siibra configuration for release
+# v2.9 (FZJ-INM1-BDA/siibra-configurations, parcellations/
+# julichbrain_v2_9_0.json), one per structure and shared by its two sides.
+# A few areas carry the source's placeholder red or green; that is the
+# atlas as published, so it is kept.
+siibra <- read.csv(here::here("data-raw", "palettes", "julich_siibra_v2_9.csv"))
+colours <- siibra$colour[match(structure_of(lut$label), siibra$structure)]
+stopifnot(!anyNA(colours))
 lut[c("R", "G", "B")] <- as.data.frame(t(grDevices::col2rgb(colours)))
 lut$A <- 0L
 write_lut(lut, file.path(source_dir, "julich_LUT.txt"))
