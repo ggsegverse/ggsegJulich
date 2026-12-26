@@ -1,3 +1,8 @@
+# ggsegJulich 2.0.1
+
+- Regions carry Julich-Brain's own colours (siibra configuration for
+  release v2.9) instead of a generated hue ramp
+
 # ggsegJulich 2.0.0
 
 - Both atlases are rebuilt with the current ggseg.extra pipeline as S7
