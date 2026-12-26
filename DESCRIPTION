@@ -26,5 +26,5 @@ Suggests:
 URL: https://github.com/ggsegverse/ggsegJulich
 BugReports: https://github.com/ggsegverse/ggsegJulich/issues
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
 Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1

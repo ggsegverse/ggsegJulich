@@ -36,7 +36,7 @@ describe("julich_subcortical atlas", {
 describe("region split", {
   it("keeps the cytoarchitectonic areas cortical", {
     regions <- unique(atlas_regions(julich_cortical()))
-    expect_equal(length(regions), 126)
+    expect_length(regions, 126)
     patterns <- c("^area 7p spl", "^area op3 poperc", "^area pf ipl")
     expect_true(all(vapply(
       patterns,
@@ -58,15 +58,15 @@ describe("region split", {
   it("draws each region once per hemisphere it reaches", {
     core <- atlas_core(julich_cortical())
     expect_false(anyDuplicated(core[c("hemi", "label")]) > 0)
-    expect_equal(nrow(core), 252)
+    expect_identical(nrow(core), 252L)
   })
 
   it("keeps hippocampus, amygdala and metathalamus subcortical", {
     regions <- unique(atlas_regions(julich_subcortical()))
-    expect_equal(length(regions), 21)
-    expect_true(any(grepl("hippocampus", regions)))
-    expect_true(any(grepl("amygdala", regions)))
-    expect_true(any(grepl("metathalamus", regions)))
+    expect_length(regions, 21)
+    expect_true(any(grepl("hippocampus", regions, fixed = TRUE)))
+    expect_true(any(grepl("amygdala", regions, fixed = TRUE)))
+    expect_true(any(grepl("metathalamus", regions, fixed = TRUE)))
   })
 
   it("carries the eight deep cerebellar nuclei in the subcortical atlas", {

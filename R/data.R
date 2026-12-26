@@ -10,7 +10,6 @@
 #'   atlas of the human brain's cytoarchitecture. *Science*, 369(6506):988-992.
 #'   \doi{10.1126/science.abb4588}
 #' @return A [ggseg.formats::ggseg_atlas] object (cortical).
-#' @import ggseg.formats
 #' @export
 #' @examples
 #' julich_cortical()
