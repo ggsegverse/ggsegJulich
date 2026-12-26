@@ -10,7 +10,7 @@
 [![r-universe](https://ggseg.r-universe.dev/badges/ggsegJulich.png)](https://ggseg.r-universe.dev/ggsegJulich)
 <!-- badges: end -->
 
-Julich-Brain Cytoarchitectonic Atlas for the ggseg ecosystem.
+Julich-Brain Cytoarchitectonic Atlas for the ggsegverse.
 
 ## Installation
 
