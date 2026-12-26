@@ -7,13 +7,13 @@
   "codeRepository": "https://github.com/ggsegverse/ggsegJulich",
   "issueTracker": "https://github.com/ggsegverse/ggsegJulich/issues",
   "license": "https://spdx.org/licenses/CC0-1.0",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
     "url": "https://r-project.org"
   },
-  "runtimePlatform": "R version 4.5.2 (2025-10-31)",
+  "runtimePlatform": "R version 4.6.2 (2026-10-29)",
   "author": [
     {
       "@type": "Person",
@@ -37,6 +37,7 @@
       "@type": "SoftwareApplication",
       "identifier": "ggseg",
       "name": "ggseg",
+      "version": ">= 2.2.1.9042",
       "provider": {
         "@id": "https://cran.r-project.org",
         "@type": "Organization",
@@ -49,6 +50,7 @@
       "@type": "SoftwareApplication",
       "identifier": "ggseg3d",
       "name": "ggseg3d",
+      "version": ">= 2.1.2.9038",
       "provider": {
         "@id": "https://cran.r-project.org",
         "@type": "Organization",
@@ -130,6 +132,7 @@
       "@type": "SoftwareApplication",
       "identifier": "ggseg.formats",
       "name": "ggseg.formats",
+      "version": ">= 0.0.4.9073",
       "provider": {
         "@id": "https://cran.r-project.org",
         "@type": "Organization",
@@ -140,6 +143,8 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "NAKB",
+  "fileSize": "1953.733KB",
+  "releaseNotes": "https://github.com/ggsegverse/ggsegJulich/blob/main/NEWS.md",
+  "readme": "https://github.com/ggsegverse/ggsegJulich/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegJulich/actions/workflows/R-CMD-check.yaml"
 }
