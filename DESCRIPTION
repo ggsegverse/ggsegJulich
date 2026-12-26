@@ -1,6 +1,6 @@
 Package: ggsegJulich
 Title: Julich-Brain Cytoarchitectonic Atlas for the 'ggseg' Ecosystem
-Version: 1.0.0.9001
+Version: 2.0.0
 Authors@R: c(
     person("Athanasia Mo", "Mowinckel", , "a.m.mowinckel@psykologi.uio.no", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0002-5756-0223"))
@@ -14,10 +14,10 @@ LazyData: true
 Depends:
     R (>= 3.5)
 Imports:
-    ggseg.formats
+    ggseg.formats (>= 0.0.4.9073)
 Suggests:
-    ggseg,
-    ggseg3d,
+    ggseg (>= 2.2.1.9042),
+    ggseg3d (>= 2.1.2.9038),
     ggplot2,
     knitr,
     rmarkdown,

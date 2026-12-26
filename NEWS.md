@@ -1,3 +1,16 @@
+# ggsegJulich 2.0.0
+
+- Both atlases are rebuilt with the current ggseg.extra pipeline as S7
+  `ggseg_atlas` objects; `$` access no longer works, use the ggseg.formats
+  accessors. `region` follows the label/region/display contract and
+  `display` keeps the source spelling. Requires ggseg.formats >= 0.0.4.9073
+- The subcortical 3D meshes are no longer mirrored left/right
+- The classifier's one-sided white-matter typing is reconciled per
+  structure in the build script; the Frontal-to-Temporal-II GapMap joins
+  the cortical atlas (252 cortical, 42 subcortical regions)
+- The subcortical backdrop is the `aseg` cortical ribbon; `axial_2` and
+  `coronal_1` draw every structure, the sagittal slab is dropped
+
 # ggsegJulich 1.0.0.9001
 
 * The shipped atlases are checked by name against the source release's

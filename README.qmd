@@ -24,7 +24,7 @@ knitr::opts_chunk$set(
 [![r-universe](https://ggseg.r-universe.dev/badges/ggsegJulich)](https://ggseg.r-universe.dev/ggsegJulich)
 <!-- badges: end -->
 
-Julich-Brain Cytoarchitectonic Atlas for the ggseg ecosystem.
+Julich-Brain Cytoarchitectonic Atlas for the ggsegverse.
 
 ## Installation
 
@@ -64,7 +64,7 @@ ggplot() +
     position = position_brain(hemi ~ view),
     show.legend = FALSE
   ) +
-  scale_fill_manual(values = julich_cortical()$palette, na.value = "grey") +
+  scale_fill_manual(values = ggseg.formats::atlas_palette(julich_cortical()), na.value = "grey") +
   theme_void()
 ```
 
@@ -79,7 +79,7 @@ ggplot() +
     position = position_brain(. ~ view),
     show.legend = FALSE
   ) +
-  scale_fill_manual(values = julich_subcortical()$palette, na.value = "grey") +
+  scale_fill_manual(values = ggseg.formats::atlas_palette(julich_subcortical()), na.value = "grey") +
   theme_void()
 ```
 

@@ -103,7 +103,12 @@ cerebellar_nuclei <- paste0(
 # Id5 and Ch 123 came back cortical on one side and subcortical on the
 # other, and a structure that lands in two atlases renders as half a brain
 # in each. Id5 is insular cortex; the Ch nuclei are basal forebrain.
-forced_cortical <- paste0("Area_Id5_(Insula)_", c("left", "right"))
+forced_cortical <- c(
+  paste0("Area_Id5_(Insula)_", c("left", "right")),
+  # A GapMap fills cortex between mapped areas; the classifier sends this
+  # one subcortical, where it swamped the basal ganglia slices.
+  paste0("Frontal-to-Temporal-II_(GapMap)_", c("left", "right"))
+)
 forced_subcortical <- c(
   paste0("Ch_123_(Basal_Forebrain)_", c("left", "right")),
   cerebellar_nuclei
@@ -115,6 +120,19 @@ stopifnot(all(c(forced_cortical, forced_subcortical) %in% lut$label))
 # `type` so the lookup table on disk describes the atlas that was built.
 lut$type[lut$label %in% forced_cortical] <- "cortical"
 lut$type[lut$label %in% forced_subcortical] <- "subcortical"
+# The classifier judges thin areas against aparc+aseg one side at a time, and
+# on the 2009c grid many come back white_matter on one side or both. Julich
+# has no white-matter regions, so a structure's grey-matter side decides,
+# and a structure grey on neither side is cortex.
+types_by_structure <- split(lut$type, structure_of(lut$label))
+for (structure in names(types_by_structure)) {
+  grey <- setdiff(unique(types_by_structure[[structure]]), "white_matter")
+  if (length(grey) == 1L) {
+    lut$type[structure_of(lut$label) == structure] <- grey
+  }
+}
+lut$type[lut$type == "white_matter"] <- "cortical"
+
 stopifnot(
   # A structure whose two sides disagree would be split across atlases.
   all(tapply(lut$type, structure_of(lut$label), dplyr::n_distinct) == 1L),
@@ -157,8 +175,11 @@ atlases <- create_wholebrain_from_volume(
   input_lut = lut,
   atlas_name = "julich",
   output_dir = "data-raw",
-  cortical_labels = forced_cortical,
-  subcortical_labels = forced_subcortical,
+  force_type = list(
+    cortical = forced_cortical,
+    subcortical = forced_subcortical
+  ),
+  context_opts = list(silhouette = "aseg"),
   # Intermediates are cached by step, not by LUT content, so a changed
   # lookup table would otherwise be ignored on a re-run.
   skip_existing = FALSE,
@@ -166,7 +187,10 @@ atlases <- create_wholebrain_from_volume(
 )
 
 # ── Reconcile labels in against regions out ───────────────────────
-built <- c(atlases$cortical$core$label, atlases$subcortical$core$label)
+built <- c(
+  ggseg.formats::atlas_labels(atlases$cortical),
+  ggseg.formats::atlas_labels(atlases$subcortical)
+)
 missing <- setdiff(expected_labels, sub("^[lr]h_", "", built))
 if (length(missing) > 0) {
   cli::cli_abort("{length(missing)} label{?s} reached no atlas: {missing}")
@@ -194,13 +218,32 @@ if (length(missing) > 0) {
   atlas_smooth(smoothness = 0.4)
 
 .julich_subcortical <- atlases$subcortical |>
-  atlas_simplify(keep = 0.5, labels = "^cortex") |>
-  atlas_smooth(smoothness = 0.35, labels = "^cortex", method = "chaikin") |>
-  atlas_simplify(keep = 0.25, exclude = "^cortex") |>
-  atlas_smooth(smoothness = 0.4, exclude = "^cortex")
+  atlas_simplify(keep = 0.5, pattern = ggseg.formats::context()) |>
+  atlas_smooth(
+    smoothness = 0.35,
+    pattern = ggseg.formats::context(),
+    method = "chaikin"
+  ) |>
+  atlas_simplify(keep = 0.25, exclude = ggseg.formats::context()) |>
+  atlas_smooth(smoothness = 0.4, exclude = ggseg.formats::context()) |>
+  # Three slabs of the seven draw all 44 structures between them, one of
+  # each plane. The other four repeated what these already show.
+  atlas_view_keep(c("axial_2", "coronal_1"))
 
-cli::cli_alert_info("Cortical rows: {nrow(.julich_cortical$core)}")
-cli::cli_alert_info("Subcortical rows: {nrow(.julich_subcortical$core)}")
+undrawn <- ggseg.formats::atlas_undrawn(.julich_subcortical)
+if (length(undrawn)) {
+  cli::cli_abort(c(
+    "The kept slabs no longer draw every structure.",
+    "x" = "Undrawn: {.val {undrawn}}"
+  ))
+}
+
+cli::cli_alert_info(
+  "Cortical rows: {length(ggseg.formats::atlas_labels(.julich_cortical))}"
+)
+cli::cli_alert_info(
+  "Subcortical rows: {length(ggseg.formats::atlas_labels(.julich_subcortical))}"
+)
 
 usethis::use_data(
   .julich_cortical,

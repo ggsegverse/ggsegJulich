@@ -35,8 +35,8 @@ describe("julich_subcortical atlas", {
 
 describe("region split", {
   it("keeps the cytoarchitectonic areas cortical", {
-    regions <- atlas_regions(julich_cortical())
-    expect_equal(length(regions), 125)
+    regions <- unique(atlas_regions(julich_cortical()))
+    expect_equal(length(regions), 126)
     patterns <- c("^area 7p spl", "^area op3 poperc", "^area pf ipl")
     expect_true(all(vapply(
       patterns,
@@ -56,16 +56,14 @@ describe("region split", {
   })
 
   it("draws each region once per hemisphere it reaches", {
-    core <- julich_cortical()$core
+    core <- atlas_core(julich_cortical())
     expect_false(anyDuplicated(core[c("hemi", "label")]) > 0)
-    # Fo1 and Fo2 sit on the midline: their right-hemisphere labels also
-    # reach left-hemisphere vertices, so 125 regions come to 252 rows.
     expect_equal(nrow(core), 252)
   })
 
   it("keeps hippocampus, amygdala and metathalamus subcortical", {
-    regions <- atlas_regions(julich_subcortical())
-    expect_equal(length(regions), 22)
+    regions <- unique(atlas_regions(julich_subcortical()))
+    expect_equal(length(regions), 21)
     expect_true(any(grepl("hippocampus", regions)))
     expect_true(any(grepl("amygdala", regions)))
     expect_true(any(grepl("metathalamus", regions)))
@@ -74,7 +72,7 @@ describe("region split", {
   it("carries the eight deep cerebellar nuclei in the subcortical atlas", {
     nuclei <- "dentate|interposed|fastigial"
     expect_length(
-      grep(nuclei, julich_subcortical()$core$region, value = TRUE),
+      grep(nuclei, atlas_core(julich_subcortical())$region, value = TRUE),
       8
     )
     expect_false(any(grepl(nuclei, atlas_regions(julich_cortical()))))
@@ -104,7 +102,8 @@ describe("palette", {
   expect_structure_colour <- function(atlas) {
     palette <- atlas_palette(atlas)
     expect_false(anyNA(palette))
-    structure <- atlas$core$region[match(names(palette), atlas$core$label)]
+    core <- atlas_core(atlas)
+    structure <- core$region[match(names(palette), core$label)]
     by_structure <- split(unname(palette), structure)
     expect_equal(length(unique(palette)), length(by_structure))
     expect_true(all(vapply(
@@ -126,12 +125,13 @@ describe("palette", {
 describe("subcortical geometry", {
   it("keeps the sulcal detail the context is simplified down to", {
     rings <- ring_vertices(julich_subcortical(), context = TRUE)
-    # The unsimplified ribbon has 122 contour rings, 64 interior; the
-    # build's `keep = 0.5` leaves 92 and 51. These floors sit below that
-    # and well above the roughly 28 the structures' own `keep` would
-    # leave, so they catch the outline collapsing into a blob.
-    expect_gt(nrow(rings), 80)
-    expect_gt(sum(rings$subgroup > 1), 40)
+    # Per kept view: the aseg ribbon keeps about 30 rings, 15 of them
+    # interior, after the build's `keep = 0.5`; the structures' own `keep`
+    # would leave under 10, so these floors catch the outline collapsing
+    # into a blob.
+    n_views <- length(atlas_views(julich_subcortical()))
+    expect_gt(nrow(rings) / n_views, 25)
+    expect_gt(sum(rings$subgroup > 1) / n_views, 12)
   })
 
   it("leaves the structures smooth rather than faceted", {
