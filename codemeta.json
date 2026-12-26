@@ -7,7 +7,7 @@
   "codeRepository": "https://github.com/ggsegverse/ggsegJulich",
   "issueTracker": "https://github.com/ggsegverse/ggsegJulich/issues",
   "license": "https://spdx.org/licenses/CC0-1.0",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
@@ -143,7 +143,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "1953.733KB",
+  "fileSize": "1948.335KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegJulich/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegJulich/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegJulich/actions/workflows/R-CMD-check.yaml"
