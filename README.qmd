@@ -55,32 +55,14 @@ pak::pak("ggsegverse/ggsegJulich")
 #| label: cortical
 library(ggseg)
 library(ggsegJulich)
-library(ggplot2)
-
-ggplot() +
-  geom_brain(
-    atlas = julich_cortical(),
-    mapping = aes(fill = label),
-    position = position_brain(hemi ~ view),
-    show.legend = FALSE
-  ) +
-  scale_fill_manual(values = ggseg.formats::atlas_palette(julich_cortical()), na.value = "grey") +
-  theme_void()
+plot(julich_cortical())
 ```
 
 ## Subcortical atlas
 
 ```{r}
 #| label: subcortical
-ggplot() +
-  geom_brain(
-    atlas = julich_subcortical(),
-    mapping = aes(fill = label),
-    position = position_brain(. ~ view),
-    show.legend = FALSE
-  ) +
-  scale_fill_manual(values = ggseg.formats::atlas_palette(julich_subcortical()), na.value = "grey") +
-  theme_void()
+plot(julich_subcortical())
 ```
 
 ## Data source
