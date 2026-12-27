@@ -1,0 +1,10 @@
+# Package index
+
+## Atlases
+
+Brain atlases bundled in this package
+
+- [`julich_cortical()`](https://ggsegverse.github.io/ggsegJulich/reference/julich_cortical.md)
+  : Julich-Brain Cortical Atlas
+- [`julich_subcortical()`](https://ggsegverse.github.io/ggsegJulich/reference/julich_subcortical.md)
+  : Julich-Brain Subcortical Atlas
