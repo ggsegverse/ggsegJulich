@@ -11,6 +11,7 @@ Julich-Brain cytoarchitectonic maps of the human brain for the 'ggseg' ecosystem
 \seealso{
 Useful links:
 \itemize{
+  \item \url{https://ggsegverse.github.io/ggsegJulich/}
   \item \url{https://github.com/ggsegverse/ggsegJulich}
   \item Report bugs at \url{https://github.com/ggsegverse/ggsegJulich/issues}
 }
