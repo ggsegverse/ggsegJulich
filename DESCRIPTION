@@ -23,8 +23,9 @@ Suggests:
     rmarkdown,
     testthat (>= 3.0.0),
     vdiffr
-URL: https://github.com/ggsegverse/ggsegJulich
+URL: https://ggsegverse.github.io/ggsegJulich/, https://github.com/ggsegverse/ggsegJulich
 BugReports: https://github.com/ggsegverse/ggsegJulich/issues
 Roxygen: list(markdown = TRUE)
 Config/testthat/edition: 3
 Config/roxygen2/version: 8.1.1
+Config/Needs/website: ggsegverse/ggseg.docs
