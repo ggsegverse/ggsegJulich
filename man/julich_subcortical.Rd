@@ -23,7 +23,8 @@ atlas of the human brain's cytoarchitecture. \emph{Science}, 369(6506):988-992.
 }
 \seealso{
 Other ggseg_atlases:
-\code{\link[=julich_cortical]{julich_cortical()}}
+\code{\link[=julich_cortical]{julich_cortical()}},
+\code{\link[=julich_hippocampal]{julich_hippocampal()}}
 }
 \concept{ggseg_atlases}
 \concept{subcortical_atlases}

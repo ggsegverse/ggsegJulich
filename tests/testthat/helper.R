@@ -1,5 +1,6 @@
 library(ggseg)
 library(ggplot2)
+library(vdiffr)
 
 ring_vertices <- function(atlas, context) {
   geom <- ggseg.formats::atlas_polygons(atlas)
