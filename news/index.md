@@ -1,5 +1,14 @@
 # Changelog
 
+## ggsegJulich 2.1.0
+
+- New
+  [`julich_hippocampal()`](https://ggsegverse.github.io/ggsegJulich/reference/julich_hippocampal.md),
+  the hippocampal subfields drawn on HippUnfold’s unfolded sheet.
+  Sampled on the MNI152NLin2009cAsym surface, the space the release is
+  already in, so no registration is involved. Requires ggseg.formats \>=
+  0.0.4.9076
+
 ## ggsegJulich 2.0.2
 
 - The package describes itself as part of the ggsegverse

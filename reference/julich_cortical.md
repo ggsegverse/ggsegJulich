@@ -24,6 +24,7 @@ human brain's cytoarchitecture. *Science*, 369(6506):988-992.
 ## See also
 
 Other ggseg_atlases:
+[`julich_hippocampal()`](https://ggsegverse.github.io/ggsegJulich/reference/julich_hippocampal.md),
 [`julich_subcortical()`](https://ggsegverse.github.io/ggsegJulich/reference/julich_subcortical.md)
 
 ## Examples
