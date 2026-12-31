@@ -5,6 +5,10 @@
   release is already in, so no registration is involved. Requires
   ggseg.formats >= 0.0.4.9076
 
+# ggsegJulich 2.0.2
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegJulich 2.0.1
 
 - Regions carry Julich-Brain's own colours (siibra configuration for
