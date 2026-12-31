@@ -1,5 +1,9 @@
 # Changelog
 
+## ggsegJulich 2.0.2
+
+- The package describes itself as part of the ggsegverse
+
 ## ggsegJulich 2.0.1
 
 - Regions carry Julich-Brain’s own colours (siibra configuration for

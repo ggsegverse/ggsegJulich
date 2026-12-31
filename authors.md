@@ -11,13 +11,13 @@ Source:
 [`DESCRIPTION`](https://github.com/ggsegverse/ggsegJulich/blob/main/DESCRIPTION)
 
 Mowinckel A (2026). *ggsegJulich: Julich-Brain Cytoarchitectonic Atlas
-for the 'ggseg' Ecosystem*. R package version 2.0.1,
+for the 'ggsegverse' Ecosystem*. R package version 2.0.2,
 <https://ggsegverse.github.io/ggsegJulich/>.
 
     @Manual{,
-      title = {ggsegJulich: Julich-Brain Cytoarchitectonic Atlas for the 'ggseg' Ecosystem},
+      title = {ggsegJulich: Julich-Brain Cytoarchitectonic Atlas for the 'ggsegverse' Ecosystem},
       author = {Athanasia Mo Mowinckel},
       year = {2026},
-      note = {R package version 2.0.1},
+      note = {R package version 2.0.2},
       url = {https://ggsegverse.github.io/ggsegJulich/},
     }
